@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Mi colección de perfumes</title>
+<meta name="claude:search" content="Aplicación personal con una colección de 73 perfumes. Recomienda cada día un perfume y un layering según temperatura, momento y plan, y permite buscar por marca, estación, familia o nota, guardar favoritos, crear mezclas y añadir fotos. Aspecto de estudio negro, manchas de tinta, menús de cristal, frascos en 3D rodeados por una cámara que gira 360 grados y cajas que se abren. También: armario de fragancias, catálogo de perfumes, perfume del día.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050609">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Perfumes"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<main id="vista" tabindex="-1"></main>
+<nav aria-label="Secciones"><i aria-hidden="true"></i>
+<a href="#hoy"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Hoy</a>
+<a href="#coleccion"><svg viewBox="0 0 24 24"><path d="M9 2h6v4H9zM6 10q0-4 4-4h4q4 0 4 4v10q0 2-2 2H8q-2 0-2-2zM6 14h12"/></svg>Colección</a>
+<a href="#layering"><svg viewBox="0 0 24 24"><path d="M9 3q6 7 6 11a6 6 0 0 1-12 0q0-4 6-11zM14 6l2-3q5 7 5 11a5 5 0 0 1-5 5"/></svg>Layering</a>
+<a href="#favoritos"><svg viewBox="0 0 24 24"><path d="M12 21C2 14 2 9 3.500 6.500 6 3 10.500 4 12 7.500 13.500 4 18 3 20.500 6.500 22 9 22 14 12 21z"/></svg>Favoritos</a>
+</nav>
+<div id="aviso" role="status" aria-live="polite"></div>
+<input type="file" id="foto" accept="image/*" hidden>
+<script src="data.js"></script><script src="frasco3d.js"></script><script src="app.js"></script>
+</body></html>
